@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7efef">
+  <title>You Got a Mail!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Dancing+Script:wght@500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main id="app" class="stage stage-one">
+    <header class="intro"><span class="eyebrow">A LITTLE SOMETHING FOR YOU</span><h1 id="header-title">YOU GOT A MAIL!</h1><span class="title-heart" aria-hidden="true">♡</span></header>
+    <section class="delivery" aria-label="A letter waiting in a mail slot">
+      <div class="slot" aria-hidden="true"><span class="slot-lip"></span><span class="slot-shine"></span></div>
+      <div class="envelope-wrap" id="envelope-wrap">
+        <button class="envelope" id="envelope" aria-label="Open your letter" type="button">
+          <span class="letter-peek" id="letter-peek"><span class="peek-salutation"></span><span class="peek-line"></span></span>
+          <span class="peek-photo peek-photo-one" aria-hidden="true"></span><span class="peek-photo peek-photo-two" aria-hidden="true"></span>
+          <span class="env-back"></span><span class="env-pocket-left"></span><span class="env-pocket-right"></span><span class="env-pocket-bottom"></span>
+          <span class="env-flap"></span><span class="seal" aria-hidden="true">♥</span><span class="env-bow" aria-hidden="true">🎀</span>
+        </button>
+      </div>
+    </section>
+    <p class="peek-helper" id="peek-helper" aria-live="polite">(click on the letter to read it)</p>
+    <button class="pill action-button" id="action-button" type="button">click here to claim your mail!</button>
+    <section class="scrapbook" id="scrapbook" aria-label="Your letter and memories">
+      <div class="falling-leaves" aria-hidden="true"><span>🍁</span><span>🍁</span><span>🍁</span><span>🍁</span><span>🍁</span><span>🍁</span><span>🍁</span><span>🍁</span></div>
+      <div class="scrapbook-inner">
+        <div class="photo-column photo-column-left" id="photos-left"></div>
+        <article class="letter-card" id="letter-card">
+          <span class="card-bow" aria-hidden="true">🎀</span>
+          <div class="letter-content"><span class="airmail airmail-top" aria-hidden="true"></span><span class="airmail airmail-bottom" aria-hidden="true"></span><p class="salutation" id="salutation"></p><div class="letter-body" id="letter-body"></div><p class="sign-off" id="sign-off"></p><span class="doodle" aria-hidden="true">♡ ✉</span></div>
+        </article>
+        <div class="photo-column photo-column-right" id="photos-right"></div>
+      </div>
+      <button class="pill back-button" id="back-button" type="button">back</button>
+    </section>
+    <div class="butterfly-layer" id="butterfly-layer" aria-hidden="true"></div>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Pause background music" title="Pause music" hidden><span aria-hidden="true">♫</span></button>
+    <audio id="background-music" preload="none" loop></audio>
+  </main>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Larger photo view" hidden><button class="lightbox-close" id="lightbox-close" aria-label="Close photo" type="button">×</button><figure><div id="lightbox-image"></div></figure></div>
+</body>
+</html>
